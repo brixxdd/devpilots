@@ -6,7 +6,6 @@ import { useLocale, useTranslations } from "next-intl";
 import { whatsappUrl } from "@/lib/utils";
 import { Button } from "./ui/Button";
 import { Badge } from "./ui/Badge";
-import { Reveal } from "./ui/Reveal";
 
 const heroStats = [
   { es: { title: "Presencia", copy: "Tu negocio se ve serio en internet." }, en: { title: "Presence", copy: "Your business looks credible online." } },
@@ -32,7 +31,7 @@ export function Hero() {
   return (
     <section id="inicio" className="relative min-h-svh overflow-hidden pb-20 pt-36 max-md:min-h-0 max-md:pb-14 max-md:pt-28">
       <div className="shell grid items-center gap-[clamp(2.25rem,6vw,4.75rem)] lg:grid-cols-[minmax(0,1fr)_minmax(390px,0.72fr)]">
-        <Reveal className="relative z-10">
+        <div className="relative z-10">
           <Badge icon={Compass} className="mb-6">
             {t("badge")}
           </Badge>
@@ -58,11 +57,11 @@ export function Hero() {
               </div>
             ))}
           </div>
-        </Reveal>
+        </div>
 
-        <Reveal className="relative min-h-[620px] max-lg:min-h-[570px] max-[430px]:min-h-[600px]" aria-label={t("visualAria")}>
+        <div className="relative min-h-[620px] max-lg:min-h-[570px] max-[430px]:min-h-[600px]" aria-label={t("visualAria")}>
           <HeroVisual dashboardBadges={dashboardBadges} locale={locale} />
-        </Reveal>
+        </div>
       </div>
     </section>
   );

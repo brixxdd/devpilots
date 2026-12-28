@@ -16,8 +16,8 @@ function umamiOrigin(): string | null {
 
 function buildCsp(): string {
   const umami = umamiOrigin();
-  const scriptSrc = ["'self'", "'unsafe-inline'", "https://www.googletagmanager.com", "https://connect.facebook.net"];
-  const connectSrc = ["'self'", "https://www.google-analytics.com", "https://www.facebook.com"];
+  const scriptSrc = ["'self'", "'unsafe-inline'", "https://www.googletagmanager.com", "https://connect.facebook.net", "https://static.cloudflareinsights.com"];
+  const connectSrc = ["'self'", "https://www.google-analytics.com", "https://www.facebook.com", "https://cloudflareinsights.com"];
   if (umami) {
     scriptSrc.push(umami);
     connectSrc.push(umami);
